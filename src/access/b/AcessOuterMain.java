@@ -4,6 +4,7 @@ import access.a.AccessData;
 
 public class AcessOuterMain {
     static void main(String[] args) {
+        //외부패키지 AccessData
         AccessData data = new AccessData();
 
         //public은 어디에서나 호출 가능
