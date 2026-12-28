@@ -10,17 +10,17 @@ public class CarMain {
     static void main(String[] args) {
         ElectricCar eCar = new ElectricCar();
         eCar.charge();
-        eCar.move();
-        eCar.openDoor();
+        eCar.move(); //상속으로 처리
+        eCar.openDoor(); //상속으로 처리
 
         GasCar gCar = new GasCar();
-        gCar.move();
+        gCar.move(); //상속으로 처리
         gCar.fillUp();
-        gCar.openDoor();
+        gCar.openDoor(); //상속으로 처리
 
         HydrogenCar hCar = new HydrogenCar();
-        hCar.move();
+        hCar.move(); //상속으로 처리
         hCar.fillHydrogen();
-        hCar.openDoor();
+        hCar.openDoor(); //상속으로 처리
     }
 }
