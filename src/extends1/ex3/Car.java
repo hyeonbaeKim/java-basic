@@ -1,10 +1,5 @@
 package extends1.ex3;
 
-/*
-모든 차량에 openDoor()기능을 추가해야 한다.
-새로운 HybrogenCar를 추가해야한다.
-HybrogenCar는 fillHydrogen() 기능을 통해 수소차를 충전할 수 있다.
-*/
 public class Car {
 
     public void move(){
